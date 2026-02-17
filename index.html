@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Adaptive Articles Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Adaptive Articles Quiz</h1>
+      <p class="muted">15 questions • Rule-based adaptive • Mixed sub-skills</p>
+    </header>
+
+    <section id="screen-loading" class="card">
+      <h2>Loading question bank…</h2>
+      <p class="muted">If this hangs, run via a local server (instructions below).</p>
+    </section>
+
+    <section id="screen-start" class="card hidden">
+      <h2>Ready?</h2>
+      <ul class="muted">
+        <li>Starts at difficulty <b>3</b></li>
+        <li>Correct → harder, Wrong → easier</li>
+        <li>No repeat questions</li>
+      </ul>
+      <button id="btn-start" class="btn primary">Start Quiz</button>
+    </section>
+
+    <section id="screen-quiz" class="card hidden">
+      <div class="toprow">
+        <div class="pill" id="pill-progress">Q 1 / 15</div>
+        <div class="pill" id="pill-difficulty">Difficulty: 3</div>
+      </div>
+
+      <div class="meta">
+        <div class="muted" id="meta-subskill">Sub-skill: —</div>
+      </div>
+
+      <h2 id="question-text">…</h2>
+
+      <div id="options" class="options"></div>
+
+      <div id="feedback" class="feedback hidden"></div>
+
+      <div class="actions">
+        <button id="btn-next" class="btn" disabled>Next</button>
+      </div>
+    </section>
+
+    <section id="screen-result" class="card hidden">
+      <h2>Results</h2>
+      <p id="result-summary"></p>
+
+      <h3>Sub-skill breakdown</h3>
+      <div id="result-breakdown" class="breakdown"></div>
+
+      <div class="actions">
+        <button id="btn-restart" class="btn primary">Restart</button>
+      </div>
+    </section>
+
+    <footer class="footer muted">
+      <span>v1 • Local static app</span>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+:root {
+  --bg: #0b0f19;
+  --card: #121a2a;
+  --text: #e6eefc;
+  --muted: #a7b3cc;
+  --border: #22304d;
+  --primary: #4f7cff;
+  --danger: #ff5a6b;
+  --ok: #35d07f;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: radial-gradient(1200px 600px at 10% 0%, #121a2a 0%, var(--bg) 60%);
+  color: var(--text);
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.header h1 { margin: 8px 0 4px; font-size: 24px; }
+.header p { margin: 0 0 12px; }
+
+.card {
+  background: rgba(18, 26, 42, 0.85);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.hidden { display: none; }
+
+.muted { color: var(--muted); }
+.footer { margin-top: 14px; font-size: 12px; text-align: center; }
+
+.toprow {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.pill {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.options {
+  margin-top: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.btn {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  padding: 12px 12px;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover { border-color: #2f436e; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn.primary {
+  background: linear-gradient(180deg, rgba(79,124,255,0.95), rgba(79,124,255,0.75));
+  border-color: rgba(79,124,255,0.6);
+}
+
+.option-btn {
+  text-align: left;
+  width: 100%;
+}
+
+.feedback {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.feedback.ok { border-color: rgba(53,208,127,0.5); }
+.feedback.bad { border-color: rgba(255,90,107,0.5); }
+
+.actions {
+  margin-top: 14px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.breakdown {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.break-item {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}

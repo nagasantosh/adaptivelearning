@@ -1,0 +1,2102 @@
+[
+  {
+    "id": 1,
+    "subSkill": "A_vs_An",
+    "difficulty": 1,
+    "questionText": "She has ___ cat at home.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "Cat begins with a consonant sound, so we use 'a'."
+  },
+  {
+    "id": 2,
+    "subSkill": "A_vs_An",
+    "difficulty": 1,
+    "questionText": "He ate ___ orange after dinner.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "Orange begins with a vowel sound, so we use 'an'."
+  },
+  {
+    "id": 3,
+    "subSkill": "A_vs_An",
+    "difficulty": 1,
+    "questionText": "I saw ___ elephant in the zoo.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "Elephant begins with a vowel sound, so we use 'an'."
+  },
+  {
+    "id": 4,
+    "subSkill": "A_vs_An",
+    "difficulty": 1,
+    "questionText": "They bought ___ car yesterday.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "Car begins with a consonant sound, so we use 'a'."
+  },
+  {
+    "id": 5,
+    "subSkill": "A_vs_An",
+    "difficulty": 1,
+    "questionText": "We watched ___ movie last night.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "Movie begins with a consonant sound, so we use 'a'."
+  },
+  {
+    "id": 6,
+    "subSkill": "A_vs_An",
+    "difficulty": 2,
+    "questionText": "She is ___ honest person.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "Honest starts with a silent 'h' (vowel sound), so we use 'an'."
+  },
+  {
+    "id": 7,
+    "subSkill": "A_vs_An",
+    "difficulty": 2,
+    "questionText": "It took ___ hour to finish.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "Hour starts with a silent 'h' (vowel sound), so we use 'an'."
+  },
+  {
+    "id": 8,
+    "subSkill": "A_vs_An",
+    "difficulty": 2,
+    "questionText": "He bought ___ umbrella.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "Umbrella begins with a vowel sound, so we use 'an'."
+  },
+  {
+    "id": 9,
+    "subSkill": "A_vs_An",
+    "difficulty": 2,
+    "questionText": "She wants ___ new phone.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "New begins with a consonant sound, so we use 'a'."
+  },
+  {
+    "id": 10,
+    "subSkill": "A_vs_An",
+    "difficulty": 2,
+    "questionText": "I need ___ pencil to write.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "Pencil begins with a consonant sound, so we use 'a'."
+  },
+  {
+    "id": 11,
+    "subSkill": "A_vs_An",
+    "difficulty": 3,
+    "questionText": "He is ___ university student.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "University starts with a 'yoo' sound, so we use 'a'."
+  },
+  {
+    "id": 12,
+    "subSkill": "A_vs_An",
+    "difficulty": 3,
+    "questionText": "She spoke to ___ European tourist.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "European starts with a 'yoo' sound, so we use 'a'."
+  },
+  {
+    "id": 13,
+    "subSkill": "A_vs_An",
+    "difficulty": 3,
+    "questionText": "It was ___ unusual idea.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "Unusual begins with a vowel sound, so we use 'an'."
+  },
+  {
+    "id": 14,
+    "subSkill": "A_vs_An",
+    "difficulty": 3,
+    "questionText": "They live in ___ one-room apartment.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "One begins with a 'w' sound, so we use 'a'."
+  },
+  {
+    "id": 15,
+    "subSkill": "A_vs_An",
+    "difficulty": 3,
+    "questionText": "She adopted ___ injured bird.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "Injured begins with a vowel sound, so we use 'an'."
+  },
+  {
+    "id": 16,
+    "subSkill": "A_vs_An",
+    "difficulty": 4,
+    "questionText": "He is ___ MBA graduate.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "MBA is pronounced 'em-bee-ay' (vowel sound), so we use 'an'."
+  },
+  {
+    "id": 17,
+    "subSkill": "A_vs_An",
+    "difficulty": 4,
+    "questionText": "She bought ___ LCD screen.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "LCD is pronounced 'el-see-dee' (vowel sound), so we use 'an'."
+  },
+  {
+    "id": 18,
+    "subSkill": "A_vs_An",
+    "difficulty": 4,
+    "questionText": "It was ___ UFO sighting.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "UFO is often pronounced 'you-eff-oh' (consonant 'y' sound), so we use 'a'."
+  },
+  {
+    "id": 19,
+    "subSkill": "A_vs_An",
+    "difficulty": 4,
+    "questionText": "He got ___ X-ray today.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "X-ray begins with a vowel sound ('eks'), so we use 'an'."
+  },
+  {
+    "id": 20,
+    "subSkill": "A_vs_An",
+    "difficulty": 4,
+    "questionText": "She is ___ HR manager.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "HR is pronounced 'aitch-ar' (vowel sound), so we use 'an'."
+  },
+  {
+    "id": 21,
+    "subSkill": "A_vs_An",
+    "difficulty": 5,
+    "questionText": "He gave ___ one-time payment.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "One begins with a 'w' sound, so we use 'a'."
+  },
+  {
+    "id": 22,
+    "subSkill": "A_vs_An",
+    "difficulty": 5,
+    "questionText": "She is ___ heir to the property.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "Heir starts with a vowel sound (silent 'h'), so we use 'an'."
+  },
+  {
+    "id": 23,
+    "subSkill": "A_vs_An",
+    "difficulty": 5,
+    "questionText": "They planned ___ eight-day trip.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "Eight begins with a vowel sound, so we use 'an'."
+  },
+  {
+    "id": 24,
+    "subSkill": "A_vs_An",
+    "difficulty": 5,
+    "questionText": "It was ___ unique opportunity.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "Unique starts with a 'yoo' sound, so we use 'a'."
+  },
+  {
+    "id": 25,
+    "subSkill": "A_vs_An",
+    "difficulty": 5,
+    "questionText": "She is ___ honorable guest.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "Honorable starts with a silent 'h' (vowel sound), so we use 'an'."
+  },
+  {
+    "id": 26,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 1,
+    "questionText": "I need ___ pen to sign this form.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "This is any pen (not a specific one), so we use 'a'."
+  },
+  {
+    "id": 27,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 1,
+    "questionText": "She is looking for ___ job.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "Job is mentioned generally (one of many), so we use 'a'."
+  },
+  {
+    "id": 28,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 1,
+    "questionText": "He wants to buy ___ apartment in the city.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "Apartment is mentioned generally (one of many), so we use 'an'."
+  },
+  {
+    "id": 29,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 1,
+    "questionText": "Can you close ___ door, please?",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "It refers to a specific door (the one here), so we use 'the'."
+  },
+  {
+    "id": 30,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 1,
+    "questionText": "Please pass me ___ salt.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "It refers to a specific salt container (on the table), so we use 'the'."
+  },
+  {
+    "id": 31,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 2,
+    "questionText": "I saw ___ dog outside my house this morning.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "First mention of a dog (not identified), so we use 'a'."
+  },
+  {
+    "id": 32,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 2,
+    "questionText": "I found ___ book you were talking about.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "It’s a specific, known book, so we use 'the'."
+  },
+  {
+    "id": 33,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 2,
+    "questionText": "She opened ___ window to let in some air.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "It refers to a particular window in that room, so we use 'the'."
+  },
+  {
+    "id": 34,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 2,
+    "questionText": "He is reading ___ newspaper.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "Any newspaper (not specified), so we use 'a'."
+  },
+  {
+    "id": 35,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 2,
+    "questionText": "Where is ___ teacher who teaches us English?",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "It refers to a specific teacher known to both, so we use 'the'."
+  },
+  {
+    "id": 36,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 3,
+    "questionText": "She went to ___ bank to deposit some money.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "In context, it’s the bank she uses/that is known, so 'the' fits."
+  },
+  {
+    "id": 37,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 3,
+    "questionText": "I met ___ actor at the event yesterday.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "an",
+    "explanation": "First mention; actor starts with a vowel sound, so 'an'."
+  },
+  {
+    "id": 38,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 3,
+    "questionText": "He lives near ___ river that flows through the town.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "It refers to a particular river identified by description, so 'the'."
+  },
+  {
+    "id": 39,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 3,
+    "questionText": "We need ___ solution to this problem.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "Any solution (one of many) is meant, so 'a'."
+  },
+  {
+    "id": 40,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 3,
+    "questionText": "She is the kind of person who always tells ___ truth.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Truth here is treated as a specific concept in this context, so 'the'."
+  },
+  {
+    "id": 41,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 4,
+    "questionText": "The police are looking for ___ man who stole the wallet.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "A specific man is identified by the clause, so 'the'."
+  },
+  {
+    "id": 42,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 4,
+    "questionText": "He bought ___ guitar, but ___ guitar was very expensive.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "First mention: we introduce one guitar, so 'a' fits for the blank."
+  },
+  {
+    "id": 43,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 4,
+    "questionText": "I like ___ music that helps me focus.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "The clause specifies a particular kind of music, so 'the'."
+  },
+  {
+    "id": 44,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 4,
+    "questionText": "She is ___ best student in the class.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Superlatives normally take 'the' (best), so 'the'."
+  },
+  {
+    "id": 45,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 4,
+    "questionText": "They visited ___ museum we talked about last week.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "It’s a specific museum already known, so 'the'."
+  },
+  {
+    "id": 46,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 5,
+    "questionText": "He was promoted to ___ manager of the team.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "The role is specific in that organization/team context, so 'the'."
+  },
+  {
+    "id": 47,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 5,
+    "questionText": "She plays ___ piano very well.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Musical instruments are often used with 'the' in general sense (play the piano)."
+  },
+  {
+    "id": 48,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 5,
+    "questionText": "___ Internet has changed the way we learn.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Common usage: 'the Internet'."
+  },
+  {
+    "id": 49,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 5,
+    "questionText": "He is ___ only person who can solve this.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Only is a limiting adjective; we use 'the'."
+  },
+  {
+    "id": 50,
+    "subSkill": "A_An_vs_The",
+    "difficulty": 5,
+    "questionText": "She is ___ head of the department.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "A unique role in the department context, so 'the'."
+  },
+  {
+    "id": 51,
+    "subSkill": "Zero_Article",
+    "difficulty": 1,
+    "questionText": "___ Cats are popular pets.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Plural nouns used generally take no article."
+  },
+  {
+    "id": 52,
+    "subSkill": "Zero_Article",
+    "difficulty": 1,
+    "questionText": "She drinks ___ milk every day.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Uncountable nouns used generally take no article."
+  },
+  {
+    "id": 53,
+    "subSkill": "Zero_Article",
+    "difficulty": 1,
+    "questionText": "He likes ___ music.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Uncountable noun used generally takes no article."
+  },
+  {
+    "id": 54,
+    "subSkill": "Zero_Article",
+    "difficulty": 1,
+    "questionText": "___ Students should be punctual.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Plural noun used in a general sense takes no article."
+  },
+  {
+    "id": 55,
+    "subSkill": "Zero_Article",
+    "difficulty": 1,
+    "questionText": "We need ___ water.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Uncountable noun used generally takes no article."
+  },
+  {
+    "id": 56,
+    "subSkill": "Zero_Article",
+    "difficulty": 2,
+    "questionText": "They play ___ cricket on Sundays.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Sports are usually used without an article."
+  },
+  {
+    "id": 57,
+    "subSkill": "Zero_Article",
+    "difficulty": 2,
+    "questionText": "She speaks ___ English fluently.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Languages are generally used without an article."
+  },
+  {
+    "id": 58,
+    "subSkill": "Zero_Article",
+    "difficulty": 2,
+    "questionText": "He eats ___ rice for lunch.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Uncountable noun used generally takes no article."
+  },
+  {
+    "id": 59,
+    "subSkill": "Zero_Article",
+    "difficulty": 2,
+    "questionText": "___ Dogs need regular exercise.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Plural noun used generally takes no article."
+  },
+  {
+    "id": 60,
+    "subSkill": "Zero_Article",
+    "difficulty": 2,
+    "questionText": "She prefers ___ tea to coffee.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Uncountable noun in general sense takes no article."
+  },
+  {
+    "id": 61,
+    "subSkill": "Zero_Article",
+    "difficulty": 3,
+    "questionText": "He went to ___ school early today.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "In the sense of attending school, we use no article."
+  },
+  {
+    "id": 62,
+    "subSkill": "Zero_Article",
+    "difficulty": 3,
+    "questionText": "She goes to ___ bed at 10 p.m.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Fixed expression: go to bed (no article)."
+  },
+  {
+    "id": 63,
+    "subSkill": "Zero_Article",
+    "difficulty": 3,
+    "questionText": "They are at ___ home right now.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Fixed expression: at home (no article)."
+  },
+  {
+    "id": 64,
+    "subSkill": "Zero_Article",
+    "difficulty": 3,
+    "questionText": "We have ___ breakfast at 8 a.m.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Meals are often used without an article."
+  },
+  {
+    "id": 65,
+    "subSkill": "Zero_Article",
+    "difficulty": 3,
+    "questionText": "He is in ___ hospital for treatment.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "In BrE, for the purpose of treatment, 'in hospital' uses no article."
+  },
+  {
+    "id": 66,
+    "subSkill": "Zero_Article",
+    "difficulty": 4,
+    "questionText": "___ Information is important.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Information is uncountable and used generally, so no article."
+  },
+  {
+    "id": 67,
+    "subSkill": "Zero_Article",
+    "difficulty": 4,
+    "questionText": "She gave me ___ advice.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Advice is uncountable and used generally, so no article."
+  },
+  {
+    "id": 68,
+    "subSkill": "Zero_Article",
+    "difficulty": 4,
+    "questionText": "___ Happiness matters more than money.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Abstract nouns used generally often take no article."
+  },
+  {
+    "id": 69,
+    "subSkill": "Zero_Article",
+    "difficulty": 4,
+    "questionText": "They study ___ mathematics at college.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Subjects are generally used without an article."
+  },
+  {
+    "id": 70,
+    "subSkill": "Zero_Article",
+    "difficulty": 4,
+    "questionText": "He is interested in ___ science.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Fields of study are generally used without an article."
+  },
+  {
+    "id": 71,
+    "subSkill": "Zero_Article",
+    "difficulty": 5,
+    "questionText": "___ Nature is beautiful.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Abstract/general concept: nature used generally takes no article."
+  },
+  {
+    "id": 72,
+    "subSkill": "Zero_Article",
+    "difficulty": 5,
+    "questionText": "___ Life is unpredictable.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Abstract/general concept: life used generally takes no article."
+  },
+  {
+    "id": 73,
+    "subSkill": "Zero_Article",
+    "difficulty": 5,
+    "questionText": "She has ___ experience in teaching.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Experience is often uncountable in this sense, so no article."
+  },
+  {
+    "id": 74,
+    "subSkill": "Zero_Article",
+    "difficulty": 5,
+    "questionText": "___ Equipment was delivered today.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Equipment is uncountable; no article in general use."
+  },
+  {
+    "id": 75,
+    "subSkill": "Zero_Article",
+    "difficulty": 5,
+    "questionText": "They are looking for ___ work.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Work is uncountable in this sense; no article."
+  },
+  {
+    "id": 76,
+    "subSkill": "Unique_The",
+    "difficulty": 1,
+    "questionText": "___ Sun rises in the east.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "There is only one sun (unique), so we use 'the'."
+  },
+  {
+    "id": 77,
+    "subSkill": "Unique_The",
+    "difficulty": 1,
+    "questionText": "We can see ___ Moon tonight.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "There is only one moon (in this context), so we use 'the'."
+  },
+  {
+    "id": 78,
+    "subSkill": "Unique_The",
+    "difficulty": 1,
+    "questionText": "She visited ___ Taj Mahal last year.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Famous unique monuments often take 'the' (the Taj Mahal)."
+  },
+  {
+    "id": 79,
+    "subSkill": "Unique_The",
+    "difficulty": 1,
+    "questionText": "He sailed across ___ Pacific Ocean.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Oceans take 'the'."
+  },
+  {
+    "id": 80,
+    "subSkill": "Unique_The",
+    "difficulty": 1,
+    "questionText": "They climbed ___ Himalayas.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Mountain ranges take 'the'."
+  },
+  {
+    "id": 81,
+    "subSkill": "Unique_The",
+    "difficulty": 2,
+    "questionText": "We crossed ___ equator during the flight.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Unique geographical lines often take 'the'."
+  },
+  {
+    "id": 82,
+    "subSkill": "Unique_The",
+    "difficulty": 2,
+    "questionText": "She read about ___ Earth in science class.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Planet Earth is often used with 'the' in general reference."
+  },
+  {
+    "id": 83,
+    "subSkill": "Unique_The",
+    "difficulty": 2,
+    "questionText": "He works at ___ United Nations.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Many organizations with 'United' take 'the' (the United Nations)."
+  },
+  {
+    "id": 84,
+    "subSkill": "Unique_The",
+    "difficulty": 2,
+    "questionText": "They traveled through ___ Netherlands.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Some country names are plural and take 'the' (the Netherlands)."
+  },
+  {
+    "id": 85,
+    "subSkill": "Unique_The",
+    "difficulty": 2,
+    "questionText": "He studied in ___ United States.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Plural/union country names often take 'the' (the United States)."
+  },
+  {
+    "id": 86,
+    "subSkill": "Unique_The",
+    "difficulty": 3,
+    "questionText": "She watched the match on ___ television.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Common usage: on the television (device/medium)."
+  },
+  {
+    "id": 87,
+    "subSkill": "Unique_The",
+    "difficulty": 3,
+    "questionText": "They listened to the news on ___ radio.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Common usage: on the radio."
+  },
+  {
+    "id": 88,
+    "subSkill": "Unique_The",
+    "difficulty": 3,
+    "questionText": "He lives near ___ River Ganga.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Rivers take 'the' (the Ganga)."
+  },
+  {
+    "id": 89,
+    "subSkill": "Unique_The",
+    "difficulty": 3,
+    "questionText": "We stayed near ___ Red Sea.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Seas take 'the'."
+  },
+  {
+    "id": 90,
+    "subSkill": "Unique_The",
+    "difficulty": 3,
+    "questionText": "They visited ___ Louvre in Paris.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Many famous museums/places take 'the' (the Louvre)."
+  },
+  {
+    "id": 91,
+    "subSkill": "Unique_The",
+    "difficulty": 4,
+    "questionText": "He is reading about ___ French Revolution.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Historical events are often referred to with 'the'."
+  },
+  {
+    "id": 92,
+    "subSkill": "Unique_The",
+    "difficulty": 4,
+    "questionText": "She visited ___ Arctic to study climate.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Regions like the Arctic take 'the'."
+  },
+  {
+    "id": 93,
+    "subSkill": "Unique_The",
+    "difficulty": 4,
+    "questionText": "They went to ___ Middle East for work.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Regions like the Middle East take 'the'."
+  },
+  {
+    "id": 94,
+    "subSkill": "Unique_The",
+    "difficulty": 4,
+    "questionText": "He crossed ___ Alps by train.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Mountain ranges take 'the' (the Alps)."
+  },
+  {
+    "id": 95,
+    "subSkill": "Unique_The",
+    "difficulty": 4,
+    "questionText": "She sailed on ___ Nile.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Rivers take 'the' (the Nile)."
+  },
+  {
+    "id": 96,
+    "subSkill": "Unique_The",
+    "difficulty": 5,
+    "questionText": "She spoke to ___ Prime Minister yesterday.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Unique government roles take 'the' in context."
+  },
+  {
+    "id": 97,
+    "subSkill": "Unique_The",
+    "difficulty": 5,
+    "questionText": "He is the captain of ___ Indian cricket team.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "A specific team in context takes 'the'."
+  },
+  {
+    "id": 98,
+    "subSkill": "Unique_The",
+    "difficulty": 5,
+    "questionText": "They took photos of ___ Statue of Liberty.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Unique monument: the Statue of Liberty."
+  },
+  {
+    "id": 99,
+    "subSkill": "Unique_The",
+    "difficulty": 5,
+    "questionText": "He is studying the history of ___ Ottoman Empire.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Empires and historical states often take 'the'."
+  },
+  {
+    "id": 100,
+    "subSkill": "Unique_The",
+    "difficulty": 5,
+    "questionText": "She visited ___ Maldives last winter.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Group-of-islands names often take 'the' (the Maldives)."
+  },
+  {
+    "id": 101,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 1,
+    "questionText": "This is ___ first time I’ve visited Delhi.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Ordinals (first, second, etc.) usually take 'the'."
+  },
+  {
+    "id": 102,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 1,
+    "questionText": "She won ___ second prize.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Ordinals usually take 'the'."
+  },
+  {
+    "id": 103,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 1,
+    "questionText": "He lives on ___ third floor.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Ordinals usually take 'the'."
+  },
+  {
+    "id": 104,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 1,
+    "questionText": "That was ___ best day of my life.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Superlatives (best, worst, etc.) usually take 'the'."
+  },
+  {
+    "id": 105,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 1,
+    "questionText": "She is ___ tallest student in the class.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Superlatives usually take 'the'."
+  },
+  {
+    "id": 106,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 2,
+    "questionText": "He is ___ fastest runner on the team.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Superlatives usually take 'the'."
+  },
+  {
+    "id": 107,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 2,
+    "questionText": "This is ___ most interesting book I’ve read.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Most + adjective (superlative) takes 'the'."
+  },
+  {
+    "id": 108,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 2,
+    "questionText": "They took ___ shortest route home.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Superlatives usually take 'the'."
+  },
+  {
+    "id": 109,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 2,
+    "questionText": "She finished ___ last question quickly.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Ordinals like last often take 'the'."
+  },
+  {
+    "id": 110,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 2,
+    "questionText": "That is ___ least expensive option.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Least is a superlative form; we use 'the'."
+  },
+  {
+    "id": 111,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 3,
+    "questionText": "He is ___ only person who knows the password.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Only is limiting; we use 'the'."
+  },
+  {
+    "id": 112,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 3,
+    "questionText": "She is ___ best player in our team.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Superlatives take 'the'."
+  },
+  {
+    "id": 113,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 3,
+    "questionText": "This is ___ next train to Mumbai.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Next often takes 'the' when referring to a specific next item."
+  },
+  {
+    "id": 114,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 3,
+    "questionText": "He chose ___ most suitable answer.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Most + adjective takes 'the'."
+  },
+  {
+    "id": 115,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 3,
+    "questionText": "They visited ___ nearest hospital.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Nearest is superlative-like; typically takes 'the'."
+  },
+  {
+    "id": 116,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 4,
+    "questionText": "She is ___ youngest of the three sisters.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Youngest is a superlative; we use 'the'."
+  },
+  {
+    "id": 117,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 4,
+    "questionText": "He bought ___ latest model of the phone.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Latest commonly takes 'the' in this sense."
+  },
+  {
+    "id": 118,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 4,
+    "questionText": "This is ___ best solution available.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Best is superlative; we use 'the'."
+  },
+  {
+    "id": 119,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 4,
+    "questionText": "He took ___ first step toward success.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Ordinals take 'the'."
+  },
+  {
+    "id": 120,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 4,
+    "questionText": "She got ___ highest marks in the exam.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Highest is superlative; we use 'the'."
+  },
+  {
+    "id": 121,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 5,
+    "questionText": "That was ___ most unforgettable experience of my life.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Most + adjective (superlative) takes 'the'."
+  },
+  {
+    "id": 122,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 5,
+    "questionText": "He made ___ final decision after careful thought.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Final acts like an ordinal; commonly takes 'the'."
+  },
+  {
+    "id": 123,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 5,
+    "questionText": "She is ___ best of all candidates.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Best is superlative; we use 'the'."
+  },
+  {
+    "id": 124,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 5,
+    "questionText": "He is ___ only child in the family.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Only is limiting; we use 'the'."
+  },
+  {
+    "id": 125,
+    "subSkill": "Superlatives_Ordinals",
+    "difficulty": 5,
+    "questionText": "We took ___ first available flight.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Ordinals/first + specific selection typically take 'the'."
+  },
+  {
+    "id": 126,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 1,
+    "questionText": "She goes to ___ school every day.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "When 'school' means the activity (studying), use no article."
+  },
+  {
+    "id": 127,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 1,
+    "questionText": "He goes to ___ bed early.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Fixed expression: go to bed (no article)."
+  },
+  {
+    "id": 128,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 1,
+    "questionText": "They are at ___ home right now.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Fixed expression: at home (no article)."
+  },
+  {
+    "id": 129,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 1,
+    "questionText": "We meet in ___ morning.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Time periods like 'in the morning' take 'the'."
+  },
+  {
+    "id": 130,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 1,
+    "questionText": "He studies at ___ night.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Fixed expression: at night (no article)."
+  },
+  {
+    "id": 131,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 2,
+    "questionText": "She is in ___ office at the moment.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "A specific place in context (the office) takes 'the'."
+  },
+  {
+    "id": 132,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 2,
+    "questionText": "He goes to ___ work by bus.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Work as an activity/place in this sense takes no article."
+  },
+  {
+    "id": 133,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 2,
+    "questionText": "They arrived in ___ afternoon.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Time periods like 'in the afternoon' take 'the'."
+  },
+  {
+    "id": 134,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 2,
+    "questionText": "I saw her on ___ bus.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Specific vehicle in context often uses 'the' (on the bus)."
+  },
+  {
+    "id": 135,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 2,
+    "questionText": "He is in ___ hospital visiting a friend.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "When visiting a specific hospital (not as a patient), use 'the hospital'."
+  },
+  {
+    "id": 136,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 3,
+    "questionText": "She went to ___ market to buy vegetables.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Often refers to a specific local market in context, so 'the'."
+  },
+  {
+    "id": 137,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 3,
+    "questionText": "He came back from ___ school late.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "When 'school' means the activity, use no article."
+  },
+  {
+    "id": 138,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 3,
+    "questionText": "They had dinner in ___ evening.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Time periods like 'in the evening' take 'the'."
+  },
+  {
+    "id": 139,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 3,
+    "questionText": "Please sit on ___ chair near the window.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Specific chair identified by description, so 'the'."
+  },
+  {
+    "id": 140,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 3,
+    "questionText": "He is in ___ bed with a fever.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "When referring to a specific bed physically, use 'the bed'."
+  },
+  {
+    "id": 141,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 4,
+    "questionText": "She goes to ___ university in Pune.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "a",
+    "explanation": "First mention of one university (not named) uses 'a'."
+  },
+  {
+    "id": 142,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 4,
+    "questionText": "He walked to ___ station to catch the train.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Specific station in the situation; typically 'the station'."
+  },
+  {
+    "id": 143,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 4,
+    "questionText": "We usually have lunch at ___ noon.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Fixed expression: at noon (no article)."
+  },
+  {
+    "id": 144,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 4,
+    "questionText": "They met in ___ front of the mall.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Fixed phrase: in the front (of something) uses 'the'."
+  },
+  {
+    "id": 145,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 4,
+    "questionText": "He stayed at ___ home for two days.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "Fixed expression: at home (no article)."
+  },
+  {
+    "id": 146,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 5,
+    "questionText": "She is studying in ___ UK for a year.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "Country name 'the UK' takes 'the'."
+  },
+  {
+    "id": 147,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 5,
+    "questionText": "He went to ___ prison for stealing.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "When 'prison' is the institution/punishment, use no article."
+  },
+  {
+    "id": 148,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 5,
+    "questionText": "The children are playing in ___ park near our house.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "A specific park near our house is known, so 'the'."
+  },
+  {
+    "id": 149,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 5,
+    "questionText": "She travelled by ___ train to Chennai.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "no article",
+    "explanation": "By + transport (by train/by bus) uses no article."
+  },
+  {
+    "id": 150,
+    "subSkill": "Fixed_Phrases",
+    "difficulty": 5,
+    "questionText": "He stayed in ___ hospital for a week after the surgery.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": "the",
+    "explanation": "In AmE and in many contexts, 'in the hospital' is common for being a patient."
+  }
+]
